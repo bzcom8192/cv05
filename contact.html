@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Bus CV V5.0.0</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+        .font-inter {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .font-lora {
+            font-family: 'Lora', serif;
+        }
+
+
+        .font-light {
+            font-weight: 300;
+        }
+
+        .font-semibold {
+            font-weight: 600;
+        }
+
+        .font-bold {
+            font-weight: 700;
+        }
+
+        .flex {
+            display: flex;
+        }
+
+        .flex-col {
+            flex-direction: column;
+        }
+
+        .justify-center {
+            justify-content: center;
+        }
+
+        .items-center {
+            align-items: center;
+        }
+
+        .color-primary {
+            color: #ffe207;
+        }
+
+        .color-secondary {
+            color: #933C24;
+        }
+
+        .bg-primary {
+            background-color: #933C24;
+        }
+
+        .color-white {
+            color: white;
+        }
+
+
+        .text-center {
+            text-align: center;
+        }
+
+        .gap-1 {
+            gap: 0.25rem;
+        }
+
+        .gap-2 {
+            gap: 0.5rem;
+        }
+
+        .gap-3 {
+            gap: 0.75rem;
+        }
+
+        .gap-4 {
+            gap: 1rem;
+        }
+
+
+        body {
+            margin: 0;
+            padding: 0;
+            color: white;
+            background-color: #030000;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .head>a {
+            color: white;
+        }
+
+        .head>.active {
+            color: #ffe207;
+        }
+
+        .h-sm {
+            height: 40px;
+        }
+
+        .h-md {
+            height: 60px;
+        }
+
+        .h-lg {
+            height: 80px;
+        }
+
+        .h-xl {
+            height: 120px;
+        }
+
+        .h-2xl {
+            height: 160px;
+        }
+
+        .container {
+            padding-top: 2rem;
+            height: calc(100vh - 10rem);
+        }
+
+        .head {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .head div:first-child {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: white;
+        }
+
+        .head>.btn {
+            border: 1px solid white;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+        }
+
+        .center {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+            height: 75%;
+            width: 70%;
+            margin: 0 auto;
+            padding-top: 3rem;
+        }
+
+        .center>div:first-child {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            align-self: flex-start;
+        }
+
+        .bottom {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            gap: 4rem;
+            padding-bottom: 2rem;
+        }
+
+        .bottom>div {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .bottom>div:first-child>img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            margin-left: -40px;
+        }
+        .bottom>div>img {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+        }
+        .bottom>div:nth-child(3)>img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            margin-left: -40px;
+        }
+
+        .desc {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            text-align: center;
+        }
+
+        .desc>div:first-child {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .desc>.sub {
+            font-size: 1rem;
+            font-weight: 300;
+            color: #cccccc;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="head font-inter">
+            <div>BusZer SAU</div>
+            <a href="/">Home</a>
+            <a href="about.html">About</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="#" class="btn active">Let's talk</a>
+        </div>
+        <div class="center">
+            <div>Contact</div>
+            <div class="desc font-inter">
+                <div class="font-lora">Let's Connect</div>
+                <div class="sub">Dont's be a stranger! Say hello and let's collaborate</div>
+            </div>
+        </div>
+        <div class="bottom font-inter">
+            <div>
+                <img src="./images/profile-icon.png" alt="">
+                <div>bzcom8192@gmail.com</div>
+            </div>
+            <div>
+                <img src="./images/pin.png" alt="">
+                <div>Thailand, Bangkok</div>
+            </div>
+            <div>
+                <img src="./images/chat.png" alt="">
+                <div>BusZer SAU</div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

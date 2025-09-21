@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Bus CV V5.0.0</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+        .font-inter {
+            font-family: 'Inter', sans-serif;
+        }
+        .font-lora {
+            font-family: 'Lora', serif;
+        }
+
+
+        .font-light {
+            font-weight: 300;
+        }
+
+        .font-semibold {
+            font-weight: 600;
+        }
+
+        .font-bold {
+            font-weight: 700;
+        }
+
+        .flex {
+            display: flex;
+        }
+
+        .flex-col {
+            flex-direction: column;
+        }
+
+        .justify-center {
+            justify-content: center;
+        }
+
+        .items-center {
+            align-items: center;
+        }
+
+        .color-primary {
+            color: #ffe207;
+        }
+
+        .color-secondary {
+            color: #933C24;
+        }
+
+        .bg-primary {
+            background-color: #933C24;
+        }
+
+        .color-white {
+            color: white;
+        }
+
+
+        .text-center {
+            text-align: center;
+        }
+
+        .gap-1 {
+            gap: 0.25rem;
+        }
+
+        .gap-2 {
+            gap: 0.5rem;
+        }
+
+        .gap-3 {
+            gap: 0.75rem;
+        }
+
+        .gap-4 {
+            gap: 1rem;
+        }
+
+
+        body {
+            margin: 0;
+            padding: 0;
+            color: white;
+            background-color: #030000;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .head>a {
+            color: white;
+        }
+
+        .head>.active {
+            color: #ffe207;
+        }
+
+        .h-sm {
+            height: 40px;
+        }
+
+        .h-md {
+            height: 60px;
+        }
+
+        .h-lg {
+            height: 80px;
+        }
+
+        .h-xl {
+            height: 120px;
+        }
+
+        .h-2xl {
+            height: 160px;
+        }
+
+        .container {
+            padding-top: 2rem;
+            height: calc(100vh - 10rem);
+        }
+
+        .head {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .head div:first-child {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: white;
+        }
+
+        .head>.btn {
+            border: 1px solid white;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+        }
+        .center{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+            width: 70%;
+            margin: 0 auto;
+        }
+        .center>.left{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 1rem;
+            margin-right: 2rem;
+            width: 50%;
+        }
+        .center>.right{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 50%;
+        }
+        .center>.right>img{
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid white;
+            object-position: 50% 0;
+        }
+        .center>.left>.title{
+            font-size: 3rem;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .center>.left>.desc{
+            font-size: 1.2rem;
+            color: #cccccc;
+        }
+        .center>.left>.social{
+            display: flex;
+            gap: 0.75rem;
+            font-size: 2rem;
+            color: #cccccc;
+        }
+        .footer{
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .footer>div:nth-child(2){
+            gap: 3rem;
+        }
+        .footer>div>img{
+            width: 32px;
+            height: 32px;
+            object-fit: contain;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="head font-inter">
+            <div>BusZer SAU</div>
+            <a href="#" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="contact.html" class="btn">Let's talk</a>
+        </div>
+        <div class="center">
+            <div class="left">
+                <div class="title font-lora">
+                    Frontend web
+                    <br>
+                    developer !
+                </div>
+                <div class="desc font-inter">
+                    Hi, I’m BusZer SAU. A passionate Front-end Web Developer based in Thailand.
+                </div>
+                <div class="social">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <i class="fa-brands fa-github"></i>
+                </div>
+            </div>
+            <div class="right">
+                <img src="./images/profile.jpg" alt="profile">
+            </div>
+        </div>
+        <div class="footer">
+            <div class="flex justify-center font-inter">My Tech Stacks</div>
+            <div class="flex gap-3 justify-center">
+                <img src="./images/html.png" alt="html">
+                <img src="./images/css.png" alt="css">
+                <img src="./images/js.png" alt="js">
+                <img src="./images/node.png" alt="node">
+                <img src="./images/react.png" alt="react">
+                <img src="./images/spring.png" alt="spring">
+                <img src="./images/java.png" alt="java">
+                <img src="./images/figma.png" alt="figma">
+                <img src="./images/firebase.png" alt="firebase">
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
